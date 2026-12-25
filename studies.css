@@ -1,0 +1,24 @@
+ul.tud-studies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+}
+.tud-studies > li {
+    border: 1px solid currentColor;
+    border-radius: .75rem;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+}
+.tud-studies > li > a { display: block; }
+.tud-studies > li > a:focus-visible { outline: 3px solid; outline-offset: 4px; }
+.tud-studies > li > a img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+.tud-studies > li > p { margin: .75rem 0 0; }
